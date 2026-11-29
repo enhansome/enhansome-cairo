@@ -15,8 +15,8 @@
             "id": 494059063,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T03:04:29Z",
-            "open_issues": 171,
+            "last_commit": "2026-11-29T01:07:13Z",
+            "open_issues": 172,
             "owner": "starkware-libs",
             "repo": "cairo",
             "stars": 1926,
@@ -73,7 +73,7 @@
             "open_issues": 0,
             "owner": "keep-starknet-strange",
             "repo": "alexandria",
-            "stars": 264,
+            "stars": 265,
             "topics": [
               "cairo-lang",
               "libraries",
@@ -474,8 +474,8 @@
             "id": 600932680,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T03:09:35Z",
-            "open_issues": 26,
+            "last_commit": "2026-11-29T01:35:05Z",
+            "open_issues": 25,
             "owner": "BibliothecaDAO",
             "repo": "eternum",
             "stars": 93,
@@ -810,7 +810,7 @@
             "open_issues": 6,
             "owner": "shramee",
             "repo": "starklings",
-            "stars": 470,
+            "stars": 471,
             "topics": []
           },
           "first_seen": "2026-08-28T05:16:01.436Z"
@@ -827,8 +827,8 @@
             "id": 620811586,
             "language": "Cairo",
             "license": "MIT",
-            "last_commit": "2026-11-07T18:46:38Z",
-            "open_issues": 15,
+            "last_commit": "2026-11-28T16:41:17Z",
+            "open_issues": 12,
             "owner": "cairo-book",
             "repo": "cairo-book",
             "stars": 277,
@@ -990,7 +990,7 @@
                 "open_issues": 23,
                 "owner": "keep-starknet-strange",
                 "repo": "awesome-starknet",
-                "stars": 1547,
+                "stars": 1545,
                 "topics": [
                   "cairo",
                   "cairo-lang",
@@ -1044,7 +1044,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:12:36.015Z",
+    "last_updated": "2026-11-29T01:57:04.519Z",
     "original_repository_info": {
       "archived": false,
       "description": "Resources for Cairo 1.0 development.",
