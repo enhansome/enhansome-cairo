@@ -15,11 +15,11 @@
             "id": 494059063,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T00:56:50Z",
-            "open_issues": 175,
+            "last_commit": "2026-12-01T09:47:28Z",
+            "open_issues": 171,
             "owner": "starkware-libs",
             "repo": "cairo",
-            "stars": 1926,
+            "stars": 1927,
             "topics": [
               "cairo",
               "computational-integrity",
@@ -474,7 +474,7 @@
             "id": 600932680,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T01:56:33Z",
+            "last_commit": "2026-12-01T09:11:42Z",
             "open_issues": 25,
             "owner": "BibliothecaDAO",
             "repo": "eternum",
@@ -990,7 +990,7 @@
                 "open_issues": 23,
                 "owner": "keep-starknet-strange",
                 "repo": "awesome-starknet",
-                "stars": 1544,
+                "stars": 1545,
                 "topics": [
                   "cairo",
                   "cairo-lang",
@@ -1044,7 +1044,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:36:21.444Z",
+    "last_updated": "2026-12-01T09:50:04.925Z",
     "original_repository_info": {
       "archived": false,
       "description": "Resources for Cairo 1.0 development.",
